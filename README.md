@@ -1,26 +1,49 @@
-### Hi there, I'm [Jonhatan  Fajardo!](https://jfajardo.github.io) 👋
+<div align="center">
 
-<a href="https://twitter.com/jfajardus">
-  <img align="left" alt="Jonhatan Fajardo | Twitter" width="21px" src="https://raw.githubusercontent.com/anuraghazra/anuraghazra/master/assets/twitter.svg" />
-</a>
+# ¡Hola! Soy Jonhatan Fajardo 👋
 
-<br />
-<br />
+### Desarrollador full stack de Colombia 🇨🇴
 
-Hi, I'm Jonhatan Fajardo, a passionate full stack developer from Colombia 🇨🇴.
+Creo productos digitales y herramientas útiles. **Simplemente imaginación.**
 
-- 🌱 I’m currently learning IA
+[![Portafolio](https://img.shields.io/badge/Portafolio-makaw.dev-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.makaw.dev)
+[![X](https://img.shields.io/badge/X-@jfajardus-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jfajardus)
 
-**Languages and Tools:**  
+</div>
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/django/django.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/flutter/flutter.png"></code>    
+---
 
-<img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=jfajardo&show_icons=true&include_all_commits=true&theme=merko" alt="Jonhatan Fajardo's github stats" />
+## Sobre mí
 
-<img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=jfajardo&layout=compact&theme=merko" />
+- 💻 Desarrollador full stack apasionado por crear para la web y más allá.
+- 🇨🇴 Desde Colombia.
+- 🧠 Siempre explorando ideas y tecnologías nuevas.
+- 🌐 Más sobre mí en [makaw.dev](https://www.makaw.dev).
 
-<img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=MakawDev&repo=TRM-Colombia&theme=merko" /> 
+## Tecnologías
 
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+</p>
+
+## Un proyecto
+
+[![TRM Colombia](https://github-readme-stats.vercel.app/api/pin/?username=MakawDev&repo=TRM-Colombia&theme=merko)](https://github.com/MakawDev/TRM-Colombia)
+
+## GitHub
+
+<div align="center">
+
+[![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=jfajardo&show_icons=true&include_all_commits=true&theme=merko&hide_border=true)](https://github.com/jfajardo)
+[![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=jfajardo&layout=compact&theme=merko&hide_border=true)](https://github.com/jfajardo?tab=repositories)
+
+</div>
+
+---
+
+<div align="center">
+  <sub>Gracias por pasar por aquí. ¡Hablemos de lo que estás creando!</sub>
+</div>
