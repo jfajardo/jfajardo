@@ -49,7 +49,9 @@
 ### `> ./logros.sh`
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=jfajardo&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" />
+  <img src="https://img.shields.io/github/followers/jfajardo?style=for-the-badge&logo=github&logoColor=00f0ff&label=SEGUIDORES&labelColor=0a0018&color=ff2bd6" />
+  <img src="https://img.shields.io/github/stars/jfajardo?style=for-the-badge&logo=starship&logoColor=00f0ff&label=ESTRELLAS&labelColor=0a0018&color=7e22ce" />
+  <img src="https://img.shields.io/badge/NIVEL-FULL__STACK-00f0ff?style=for-the-badge&logo=codeforces&logoColor=0a0018&labelColor=0a0018" />
 </p>
 
 ### `> ./commits.map`
