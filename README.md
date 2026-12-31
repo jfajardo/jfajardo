@@ -1,49 +1,49 @@
 <div align="center">
 
-# ¡Hola! Soy Jonhatan Fajardo 👋
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05010f,50:2a0040,100:ff2bd6&height=120&text=%3E%20SYSTEM%20ONLINE_&fontSize=26&fontColor=ff2bd6&fontAlignY=55&animation=twinkling" width="100%" alt="banner" />
 
-### Desarrollador full stack de Colombia 🇨🇴
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=54&duration=2500&pause=4000&color=00F0FF&center=true&vCenter=true&repeat=true&width=900&height=90&lines=JONHATAN+FAJARDO" alt="Jonhatan Fajardo" />
 
-Creo productos digitales y herramientas útiles. **Simplemente imaginación.**
+<a href="https://www.makaw.dev">
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=22&pause=1000&color=FF2BD6&center=true&vCenter=true&width=640&lines=%3E+inicializando+imaginaci%C3%B3n...;%3E+construyendo+el+futuro+desde+Colombia;%3E+web+%2F%2F+m%C3%B3vil+%2F%2F+cloud;%3E+simplemente+imaginaci%C3%B3n_" alt="Typing SVG" />
+</a>
 
-[![Portafolio](https://img.shields.io/badge/Portafolio-makaw.dev-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.makaw.dev)
-[![X](https://img.shields.io/badge/X-@jfajardus-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jfajardus)
+<br/><br/>
+
+[![makaw.dev](https://img.shields.io/badge/>_MAKAW.DEV-0a0018?style=for-the-badge&logo=googlechrome&logoColor=00f0ff&labelColor=0a0018&color=0a0018)](https://www.makaw.dev)
+[![X](https://img.shields.io/badge/>_@JFAJARDO__DEV-0a0018?style=for-the-badge&logo=x&logoColor=ff2bd6&labelColor=0a0018&color=0a0018)](https://x.com/jfajardo_dev)
+![Visitas](https://komarev.com/ghpvc/?username=jfajardo&style=for-the-badge&color=ff2bd6&label=CONEXIONES)
 
 </div>
 
----
+```bash
+┌──(jonhatan㉿makaw)-[~]
+└─$ whoami
+  rol      : full stack developer
+  base     : Colombia 🇨🇴
+  modo     : siempre explorando ideas y tecnologías nuevas
+  lema     : simplemente imaginación
+```
 
-## Sobre mí
+### `> ./stack.sh`
 
-- 💻 Desarrollador full stack apasionado por crear para la web y más allá.
-- 🇨🇴 Desde Colombia.
-- 🧠 Siempre explorando ideas y tecnologías nuevas.
-- 🌐 Más sobre mí en [makaw.dev](https://www.makaw.dev).
-
-## Tecnologías
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,react,ts,flutter,dart,go,cs,dotnet,postgres,docker,cloudflare,linux&perline=7&theme=dark" />
 </p>
 
-## Un proyecto
+### `> ./actividad.sh`
 
-[![TRM Colombia](https://github-readme-stats.vercel.app/api/pin/?username=MakawDev&repo=TRM-Colombia&theme=merko)](https://github.com/MakawDev/TRM-Colombia)
-
-## GitHub
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jfajardo&bg_color=0a0018&color=00f0ff&line=ff2bd6&point=ffe600&area=true&area_color=ff2bd6&hide_border=true&custom_title=Actividad%20en%20la%20red" width="100%" />
+</p>
 
 <div align="center">
 
-[![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=jfajardo&show_icons=true&include_all_commits=true&theme=merko&hide_border=true)](https://github.com/jfajardo)
-[![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=jfajardo&layout=compact&theme=merko&hide_border=true)](https://github.com/jfajardo?tab=repositories)
+```diff
++ conexión estable :: gracias por pasar por aquí
+- ¿tienes una idea? hablemos de lo que estás creando
+```
 
 </div>
 
----
-
-<div align="center">
-  <sub>Gracias por pasar por aquí. ¡Hablemos de lo que estás creando!</sub>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2bd6,50:2a0040,100:05010f&height=6" width="100%" />
