@@ -52,10 +52,10 @@
   <img src="https://github-profile-trophy.vercel.app/?username=jfajardo&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" />
 </p>
 
-### `> ./snake.exe`
+### `> ./commits.map`
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jfajardo/jfajardo/output/snake-cyberpunk.svg" width="100%" alt="Serpiente de contribuciones" />
+  <img src="https://ghchart.rshah.org/ff2bd6/jfajardo" width="100%" alt="Mapa de contribuciones" />
 </p>
 
 ### `> ./frase_del_dia.sh`
