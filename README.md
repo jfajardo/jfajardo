@@ -25,6 +25,15 @@
   lema     : simplemente imaginación
 ```
 
+### `> ./ahora.sh`
+
+```diff
++ [ BUILDING ]  apps SaaS para negocios de LatAm
++ [ LEARNING ]  IA aplicada, Go y Flutter
+! [ PLAYING  ]  diseño de juegos 2D
+- [ READY    ]  para colaborar en código abierto
+```
+
 ### `> ./stack.sh`
 
 <p align="center">
@@ -37,7 +46,30 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=jfajardo&bg_color=0a0018&color=00f0ff&line=ff2bd6&point=ffe600&area=true&area_color=ff2bd6&hide_border=true&custom_title=Actividad%20en%20la%20red" width="100%" />
 </p>
 
+### `> ./logros.sh`
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=jfajardo&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" />
+</p>
+
+### `> ./snake.exe`
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jfajardo/jfajardo/output/snake-cyberpunk.svg" width="100%" alt="Serpiente de contribuciones" />
+</p>
+
+### `> ./frase_del_dia.sh`
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Frase del día" />
+</p>
+
 <div align="center">
+
+### `> ./conectar.sh`
+
+[![Escríbeme](https://img.shields.io/badge/>_ESCRÍBEME-ff2bd6?style=for-the-badge&logo=x&logoColor=0a0018)](https://x.com/jfajardo_dev)
+[![makaw.dev](https://img.shields.io/badge/>_TRABAJEMOS_JUNTOS-00f0ff?style=for-the-badge&logo=rocket&logoColor=0a0018)](https://www.makaw.dev)
 
 ```diff
 + conexión estable :: gracias por pasar por aquí
